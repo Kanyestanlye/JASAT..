@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omokanye Stanley | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header (Home Section) -->
+    <header id="home">
+        <div class="nav-container">
+            <div class="logo">JASAT</div>
+
+            <!-- Desktop Nav -->
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Hamburger -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="close-btn" id="closeBtn">×</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="hero-text">
+            <h1>Welcome to My Portfolio</h1>
+            <p>Aspiring Software & Web Developer/Design</p>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm Omokanye Stanley, a passionate Computer Science student just starting my journey in the world of technology.</p>
+        <p>I'm currently building my skills in programming, web development, and problem-solving. I love creating clean, functional websites and learning new technologies every day.</p>
+        <p>As a beginner freelancer based in Kwara State, Nigeria, I'm excited to take on projects that help me grow while delivering value to clients.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" style="background: #f8fbff;">
+        <h2>Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>UI/UX Design</h3>
+                <p>Designing intuitive and modern user interfaces, wireframes, and prototypes for websites and apps.</p>
+            </div>
+            <div class="service-card">
+                <h3>Python Development</h3>
+                <p>Building scripts, automation tools, data processing apps, and backend solutions using Python.</p>
+            </div>
+            <div class="service-card">
+                <h3>Frontend Web Development</h3>
+                <p>Building responsive and modern websites using HTML, CSS, JavaScript, and frameworks like React.</p>
+            </div>
+            <div class="service-card">
+                <h3>Basic Backend Development</h3>
+                <p>Creating simple server-side applications with Node.js, Python, or PHP.</p>
+            </div>
+            <div class="service-card">
+                <h3>Website Maintenance & Fixes</h3>
+                <p>Debugging, updating, and improving existing websites.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p style="text-align:center; margin-bottom:10px;">Location: Kwara State, Nigeria</p>
+        <p class="email-display">Email: kanyestanley10@gmail.com</p>
+        <p class="email-display">Phone No: +234 905 604 7251</p>
+
+
+        <!-- FormSubmit.co integration - sends directly to your email -->
+        <form action="https://formsubmit.co/kanyestanley10@gmail.com" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+            
+            <!-- Optional: Better email subject -->
+            <input type="hidden" name="_subject" value="New Portfolio Contact Message!">
+            
+            <!-- Enable reply-to so you can reply directly -->
+            <input type="hidden" name="_replyto" value="%email%">
+            
+            <!-- Simple thank you redirect (you can change the URL if hosted elsewhere) -->
+            <input type="hidden" name="_next" value="#contact">
+            
+            <!-- Disable captcha (optional, remove if you want it) -->
+            <input type="text" name="_honey" style="display:none">
+            
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Omokanye Stanley. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeBtn = document.getElementById('closeBtn');
+
+        hamburger.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
